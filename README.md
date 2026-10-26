@@ -35,12 +35,25 @@ python src/download_data.py
 
 1. `notebooks/01_exploration.ipynb` : premier contact avec les données
 2. `notebooks/02_nettoyage.ipynb` : nettoyage et jointures, crée `data/processed/commandes_propres.csv` et `articles_propres.csv`
-3. `notebooks/03_analyse.ipynb` : à venir
+3. `notebooks/03_analyse.ipynb` : réponses aux questions, les graphiques sont enregistrés dans `figures/`
 
 ## Résultats
 
-À venir.
+1. **CA par mois** : le CA passe de 112 000 R$ en janvier 2017 à environ 950 000 R$ par mois en 2018. Le pic est en novembre 2017 avec le Black Friday : le 24 novembre fait 150 000 R$, 6 fois un jour normal.
+2. **Catégories** : health_beauty, watches_gifts et bed_bath_table font le plus de CA. Les 10 premières catégories font 62 % du CA.
+3. **Retard et note** : à l'heure la note moyenne est 4,29/5, en retard elle tombe à 2,57. 46 % des commandes en retard ont 1 étoile.
+4. **Délais par État** : 7 jours (médiane) à São Paulo, 24-25 jours dans les États du nord (RR, AM, AP).
+5. **Frais de port** : ils font 21 % du prix payé en moyenne, mais 36 % pour electronics et 5 % pour computers. Le port pèse plus sur les produits pas chers.
+
+![CA par mois](figures/01_ca_par_mois.png)
+
+![Note selon le retard](figures/04_note_selon_retard.png)
+
+![Délai par État](figures/05_delai_par_etat.png)
 
 ## Limites
 
-À venir.
+- Seules les commandes livrées sont étudiées, les annulations ne le sont pas.
+- La note dépend sûrement d'autres choses que le retard (produit, vendeur) : on voit un lien, pas une cause.
+- Certains États ont très peu de commandes, leur délai médian est moins fiable.
+- Les données s'arrêtent en août 2018.
