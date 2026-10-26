@@ -34,7 +34,7 @@ python src/download_data.py
 ## Ordre d'exécution
 
 1. `notebooks/01_exploration.ipynb` : premier contact avec les données
-2. `notebooks/02_nettoyage.ipynb` : à venir
+2. `notebooks/02_nettoyage.ipynb` : nettoyage et jointures, crée `data/processed/commandes_propres.csv` et `articles_propres.csv`
 3. `notebooks/03_analyse.ipynb` : à venir
 
 ## Résultats
