@@ -1,0 +1,16 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données : trop lourdes pour Git (> 50 Mo), voir README pour les récupérer
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+
+# Système
+.DS_Store
+Thumbs.db
